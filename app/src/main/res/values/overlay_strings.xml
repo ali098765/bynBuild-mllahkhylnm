@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clear">مسح</string>
+    <string name="overlay_click_through_off">إيقاف تمرير اللمس</string>
+    <string name="overlay_close">إغلاق</string>
+    <string name="overlay_mode_both">كلاهما</string>
+    <string name="overlay_mode_original">الأصل</string>
+    <string name="overlay_mode_translation">ترجمة</string>
+    <string name="pause">إيقاف مؤقت</string>
+    <string name="show_caption_overlay">نافذة الترجمة العائمة</string>
+    <string name="show_caption_overlay_hint">عرض الترجمة النصية المباشرة فوق الفيديوهات والتطبيقات الأخرى.</string>
+</resources>

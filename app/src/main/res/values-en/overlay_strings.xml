@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clear">Clear</string>
+    <string name="overlay_click_through_off">Turn off click-through</string>
+    <string name="overlay_close">Close</string>
+    <string name="overlay_mode_both">Both</string>
+    <string name="overlay_mode_original">Original</string>
+    <string name="overlay_mode_translation">Translation</string>
+    <string name="pause">Pause</string>
+    <string name="show_caption_overlay">Floating subtitle window</string>
+    <string name="show_caption_overlay_hint">Show live translated subtitles over videos and other apps.</string>
+</resources>

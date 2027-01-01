@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- العربية (الافتراضية) -->
+    <string name="app_name">الدبلجة العربية</string>
+    <string name="app_tagline">دبلجة فورية لصوت الهاتف بالذكاء الاصطناعي</string>
+    <string name="app_version">الإصدار 1.3.0</string>
+
+    <string name="section_key">مفتاح الوصول</string>
+    <string name="section_engine">محرك الدبلجة</string>
+    <string name="section_outputs">المخرجات والتشغيل</string>
+    <string name="section_advanced">إعدادات متقدمة</string>
+    <string name="section_transcript">النص المباشر</string>
+
+    <string name="api_key">مفتاح Gemini API</string>
+    <string name="api_key_hint">AIza…</string>
+    <string name="api_key_help">احصل على المفتاح من Google AI Studio؛ يُحفظ على هذا الهاتف فقط داخل التخزين الخاص بالتطبيق.</string>
+    <string name="target_lang">لغة الدبلجة</string>
+    <string name="model">نموذج الذكاء الاصطناعي المباشر (Live)</string>
+    <string name="save_audio">حفظ الملف الصوتي الناتج</string>
+    <string name="save_audio_hint">ملف m4a بنفس اسم الفيديو داخل مجلد التنزيلات.</string>
+    <string name="save_subtitle">حفظ الترجمة النصية</string>
+    <string name="save_subtitle_hint">ملف ترجمة SRT بنفس اسم الفيديو.</string>
+    <string name="bilingual">حفظ ترجمة اللغة الأصلية أيضاً</string>
+    <string name="bilingual_hint">ملف SRT منفصل للغة الأصلية.</string>
+    <string name="bubble">الزر العائم على الشاشة</string>
+    <string name="bubble_hint">تحكم كامل بالجلسة من داخل أي تطبيق: تشغيل، إيقاف، ووقت الدبلجة.</string>
+
+    <string name="audio_source">محتوى الملف الصوتي</string>
+    <string name="audio_source_mix">دمج الدبلجة مع الصوت الأصلي</string>
+    <string name="audio_source_dub">الدبلجة فقط</string>
+    <string name="subtitle_offset">تعويض تأخير الترجمة</string>
+    <string name="millis_short">مللي ثانية</string>
+
+    <string name="start">بدء الدبلجة</string>
+    <string name="stop">إيقاف الدبلجة</string>
+
+    <string name="status_idle">جاهز</string>
+    <string name="status_connecting">جارٍ الاتصال…</string>
+    <string name="status_live">الدبلجة المباشرة نشطة</string>
+    <string name="status_speaking">المتحدث المدبلج يتكلم الآن</string>
+    <string name="status_finishing">جارٍ حفظ الملفات…</string>
+    <string name="status_saved">تم الحفظ</string>
+
+    <string name="dub_text">نص الدبلجة</string>
+    <string name="source_text">نص اللغة الأصلية</string>
+
+    <string name="notification_channel">جلسة الدبلجة</string>
+    <string name="notification_channel_saved">حفظ المخرجات</string>
+    <string name="notification_title">الدبلجة المباشرة تعمل الآن</string>
+    <string name="notification_stop">إيقاف</string>
+    <string name="notification_saving">جارٍ حفظ المخرجات…</string>
+    <string name="notification_saved_title">تم حفظ ملفات الدبلجة</string>
+    <string name="notification_saved_none">انتهت الجلسة؛ لا يوجد شيء لحفظه.</string>
+
+    <string name="perm_mic">مطلوب إذن الميكروفون لالتقاط الصوت الذي يعمل على الجهاز.</string>
+    <string name="perm_capture">لم يُمنح إذن التقاط صوت الجهاز.</string>
+    <string name="perm_overlay">مطلوب إذن «الظهور فوق التطبيقات الأخرى» للزر العائم.</string>
+    <string name="notif_access">حتى تُحفظ الملفات بنفس اسم الفيديو المشغّل، فعّل إذن «الوصول إلى الإشعارات» لتطبيق الدبلجة العربية.</string>
+    <string name="notif_access_open">تفعيل الإذن</string>
+
+    <string name="err_no_key">أدخل مفتاح API أولاً.</string>
+    <string name="err_no_output">يجب تفعيل خيار واحد على الأقل: التشغيل المباشر أو حفظ الصوت أو حفظ الترجمة.</string>
+    <string name="err_socket">انقطع الاتصال بخادم Gemini؛ جارٍ إعادة المحاولة…</string>
+
+    <string name="saved_files">تم الحفظ في Download/ArabicDub</string>
+    <string name="how_to_title">طريقة الاستخدام</string>
+    <string name="how_to">شغّل الصوت في أي تطبيق (يوتيوب، تيليغرام، المتصفح…) واضغط «بدء الدبلجة». سيلتقط التطبيق الصوت من الهاتف ويدبلجه مباشرة؛ وعند الإيقاف يحفظ الملف الصوتي والترجمة بنفس اسم الفيديو.</string>
+    <string name="credit">تطوير QW-AI-Code</string>
+    <string name="lang_toggle">EN</string>
+
+    <!-- الزر العائم -->
+    <string name="section_bubble">الزر العائم</string>
+    <string name="bubble_keep">إبقاء الزر بعد انتهاء الدبلجة</string>
+    <string name="bubble_keep_hint">لا يختفي الزر؛ يمكنك بدء دبلجة الفيديو التالي مباشرةً منه.</string>
+    <string name="bubble_timer">إظهار وقت تسجيل الدبلجة على الزر</string>
+    <string name="bubble_timer_hint">عداد دقيقة:ثانية داخل الزر العائم.</string>
+    <string name="bubble_fade">تخفيف شفافية الزر عند الخمول</string>
+    <string name="bubble_fade_hint">يصبح الزر باهتاً عند عدم تشغيل الدبلجة حتى لا يغطي الفيديو.</string>
+    <string name="bubble_collapse">طي الزر على حافة الشاشة</string>
+    <string name="bubble_collapse_hint">يتحول عند الخمول إلى شريط رفيع على جانب الشاشة؛ ويعود بلمسة واحدة.</string>
+    <string name="bubble_snap">الالتصاق التلقائي بأقرب حافة</string>
+    <string name="bubble_snap_hint">بعد سحب الزر، يلتصق تلقائياً بأقرب حافة ويبقى داخل الشاشة.</string>
+    <string name="bubble_smart">الوضع الذكي</string>
+    <string name="bubble_smart_hint">يتكيف الزر مع حالة الجلسة: يظهر كاملاً عند بدء الدبلجة ويُطوى بسرعة عند الخمول.</string>
+    <string name="bubble_scale">حجم الزر</string>
+    <string name="bubble_tip">لمسة واحدة: بدء/إيقاف الدبلجة · سحب: تحريك · ضغط مطوّل: إخفاء حتى التشغيل التالي.</string>
+
+    <!-- مزامنة الدبلجة -->
+    <string name="dub_sync">تأخير مقصود للدبلجة</string>
+    <string name="original_level">مستوى الصوت الأصلي في ملف m4a المحفوظ</string>
+
+    <!-- مراقب التوكنز -->
+    <string name="monitor_tokens">إظهار استهلاك توكنز API</string>
+    <string name="monitor_tokens_hint">عرض بطاقة استهلاك توكنز Gemini في الشاشة الرئيسية.</string>
+    <string name="section_tokens">استهلاك توكنز Gemini API</string>
+    <string name="tokens_today">الاستهلاك اليومي (توكن)</string>
+    <string name="tokens_input">توكنز الإدخال</string>
+    <string name="tokens_output">توكنز الإخراج</string>
+    <string name="tokens_audio">توكنز الصوت (إدخال/إخراج)</string>
+    <string name="tokens_turns">عدد الجولات المحسوبة</string>
+    <string name="tokens_sessions">عدد جلسات الدبلجة</string>
+    <string name="tokens_peak">أكبر حجم سياق للجلسة</string>
+    <string name="tokens_reset_in">إعادة تعيين الحد اليومي بعد</string>
+    <string name="tokens_limit">الحد اليومي للتوكنز (من AI Studio)</string>
+    <string name="tokens_limit_hint">مثال: 1000000 — فارغ = بدون حد</string>
+    <string name="tokens_limit_unset">لم يُحدد حد يومي</string>
+    <string name="tokens_remaining">المتبقي</string>
+    <string name="tokens_note">يُقرأ هذا العدّاد من بيانات usageMetadata الخاصة بـ Gemini Live وهو تقريبي: في Live API يُعاد حساب السياق مع كل جولة. لا توفر غوغل واجهة رسمية لمعرفة الحصة المتبقية بدقة؛ تظهر حدود RPM/TPM/RPD في AI Studio ويُصفَّر العداد اليومي منتصف الليل بتوقيت المحيط الهادئ.</string>
+    <string name="tokens_dashboard">لوحة استهلاك غوغل</string>
+    <string name="tokens_reset_counter">تصفير العداد</string>
+    <string name="tokens_history">الأيام السابقة</string>
+    <string name="tokens_quota_hit">أرجعت غوغل خطأ الحصة (429)؛ انتهت الحصة اليومية لهذا المفتاح.</string>
+    <string name="tokens_retry_in">إعادة المحاولة بعد</string>
+
+    <!-- المطور والحقوق -->
+    <string name="section_about">المطور والحقوق</string>
+    <string name="about_role">تطبيق أندرويد فقط · تطوير QW-AI-Code</string>
+    <string name="about_rights">جميع الحقوق محفوظة.</string>
+    <string name="about_license">الدبلجة العربية الإصدار 1.3.0 · بدون تتبع، بدون خادم وسيط. الكود والإصدارات على GitHub.</string>
+    <string name="about_star">نجمة على GitHub</string>
+    <string name="about_open">صفحة GitHub</string>
+
+    <string name="err_quota">انتهت حصة Gemini API أو تم تقييدها (خطأ 429). راجع بطاقة استهلاك التوكنز.</string>
+    <string name="mute_original">كتم صوت الفيديو الأصلي</string>
+    <string name="unmute_original">إلغاء كتم صوت الفيديو الأصلي</string>
+    <string name="mute_dub">كتم صوت الدبلجة</string>
+    <string name="unmute_dub">إلغاء كتم صوت الدبلجة</string>
+    <string name="mute_hint">يتم كتم صوت الفيديو الأصلي فعلياً (خفض صوت الوسائط إلى الصفر) لتسمع الدبلجة بوضوح تام. وعند توصيل سماعات أو بلوتوث، تخرج الدبلجة منها فقط ولا يصدر أي صوت من مكبر الهاتف. يعود مستوى الصوت كما كان عند انتهاء الدبلجة.</string>
+    <string name="api_test">اختبار المفتاح والاتصال</string>
+    <string name="api_testing">جارٍ الفحص…</string>
+    <string name="api_ok">المفتاح يعمل واستجاب النموذج %1$s (%2$d مللي ثانية).</string>
+    <string name="api_bad_key">لم يُقبل المفتاح. احصل على مفتاح صالح من AI Studio.</string>
+    <string name="api_quota">انتهت حصة هذا المفتاح. حاول لاحقاً.</string>
+    <string name="api_quota_retry">الحصة ممتلئة؛ طلب الخادم الانتظار %1$d ثانية ثم المحاولة.</string>
+    <string name="api_missing">النموذج %1$s غير متوفر على هذا المفتاح.</string>
+    <string name="api_offline">تعذر الوصول إلى الخدمة. تحقق من اتصال الإنترنت.</string>
+    <string name="api_no_answer">لم يصل أي رد. اضغط مرة أخرى.</string>
+    <string name="original_volume">مستوى صوت الفيديو الأصلي</string>
+    <string name="dub_volume">مستوى صوت الدبلجة</string>
+    <string name="muted_short">مكتوم</string>
+
+    <!-- 1.3.0: النماذج المباشرة -->
+    <string name="model_kind_translate">ترجمة مباشرة · محاكاة صوت المتحدث</string>
+    <string name="model_kind_interpret">نموذج محادثة مباشرة · مترجم فوري</string>
+    <string name="model_new">جديد</string>
+    <string name="model_custom">➕ إدخال نموذج مخصص…</string>
+    <string name="model_custom_label">معرّف نموذج Live</string>
+    <string name="model_custom_add">إضافة واختيار</string>
+    <string name="model_custom_cancel">إلغاء</string>
+    <string name="model_custom_remove">حذف هذا النموذج المخصص من القائمة</string>
+    <string name="model_custom_invalid">معرّف النموذج غير صالح. يُسمح فقط بالأحرف الإنجليزية والأرقام والنقطة والشرطة والشرطة السفلية؛ مثل gemini-4-live.</string>
+    <string name="model_refresh">تحديث القائمة</string>
+    <string name="model_checking_short">جارٍ الفحص…</string>
+    <string name="model_checking">جارٍ جلب قائمة نماذج Live من غوغل…</string>
+    <string name="model_checked">تم العثور على %1$d نموذج Live على هذا المفتاح والقائمة محدّثة.</string>
+    <string name="model_new_found">تمت إضافة نموذج Live جديد: %1$s</string>
+    <string name="model_check_failed">تعذر جلب قائمة النماذج من غوغل؛ سيتم استخدام القائمة الداخلية للتطبيق.</string>
+    <string name="model_builtin">يتم عرض القائمة الداخلية للتطبيق.</string>
+    <string name="model_need_key">أدخل مفتاح API أولاً لجلب أحدث قائمة نماذج.</string>
+    <string name="model_auto_update">إضافة نماذج Live الجديدة تلقائياً</string>
+    <string name="model_auto_update_hint">يتم فحص قائمة نماذج Live من غوغل كل بضع ساعات، وأي نموذج جديد يُضاف تلقائياً مع وسم «جديد». هذا الفحص لا يستهلك أي توكنز.</string>
+
+    <!-- 1.3.0: الصوت والأخطاء -->
+    <string name="volume_keys_dub">أزرار صوت الهاتف تتحكم بصوت الدبلجة</string>
+    <string name="volume_keys_dub_hint">أثناء الدبلجة، تقوم أزرار الصوت (داخل التطبيق وداخل يوتيوب أو تيليغرام أو المتصفح) بتعديل صوت الدبلجة بينما يبقى الصوت الأصلي كما ضبطته.</string>
+    <string name="original_volume_hint">مستوى صوت الفيديو المباشر على الهاتف (صوت الوسائط). لا يؤثر على الملف المحفوظ.</string>
+    <string name="original_level_hint">يحدد فقط نسبة الصوت الأصلي داخل ملف m4a المحفوظ؛ الصوت الذي تسمعه الآن يُضبط من «مستوى صوت الفيديو الأصلي» في قسم المخرجات.</string>
+    <string name="original_level_inactive">يعمل هذا الشريط فقط عند تفعيل «حفظ الملف الصوتي» واختيار «دمج الدبلجة مع الصوت الأصلي».</string>
+    <string name="err_mic">بدون إذن الميكروفون لا يسمح أندرويد بالتقاط الصوت المشغّل. امنح الإذن واضغط «بدء الدبلجة» مجدداً.</string>
+    <string name="err_mute_failed">رفض أندرويد تعديل صوت الوسائط (بسبب وضع عدم الإزعاج أو قيود الشركة المصنعة)؛ قد لا يُكتم الصوت الأصلي بالكامل.</string>
+    <string name="err_setup">رفض النموذج المختار بدء الجلسة؛ اختر نموذجاً آخر. %1$s</string>
+    <string name="err_start">تعذر بدء الدبلجة. %1$s</string>
+</resources>
